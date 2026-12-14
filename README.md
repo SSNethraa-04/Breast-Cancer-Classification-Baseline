@@ -27,9 +27,18 @@ The objective is to prepare a public dataset, establish a baseline model, train 
 - Logistic Regression
 
 ## Evaluation
-The models are evaluated using accuracy on the test dataset.
 
-Actual accuracy values will be added after running the notebook.
+The models were evaluated using accuracy on the
+held-out test dataset.
+
+| Model | Accuracy |
+|---|---:|
+| Dummy Classifier (Baseline) | 63.16% |
+| Logistic Regression | 98.25% |
+
+The Logistic Regression model achieved 98.25%
+test accuracy, outperforming the baseline model.
+
 
 ## Technologies Used
 - Python
